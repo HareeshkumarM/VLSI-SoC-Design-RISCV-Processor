@@ -1,0 +1,108 @@
+# ===========================================================
+# Verilog / VHDL / FPGA Project .gitignore
+# For Vivado, Quartus, ModelSim, SymbiYosys, etc.
+# ===========================================================
+
+# --- General temporary files ---
+*.log
+*.bak
+*.tmp
+*.temp
+*.swp
+*.swo
+*.DS_Store
+*.vcd
+*.wlf
+*.vstf
+*.jou
+*.str
+*.vvp
+*.dmp
+*.elf
+*.map
+*.lst
+*.rpt
+
+# --- Simulation outputs ---
+*.sim
+*.tb
+*.out
+*.vcd
+*.ghw
+*.fst
+*.lxt
+*.lxt2
+*.wdb
+*.ucdb
+
+# --- Vivado specific ---
+*.runs/
+*.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.xpr
+*.xds
+*.ltx
+*.log
+*.jou
+*.srcs/
+*.gen/
+*.design/
+*.restore.log
+*.data/
+
+# --- Quartus specific ---
+*.qws
+*.qpf
+*.qsf
+*.rpt
+*.summary
+*.db
+*.jdi
+*.smsg
+*.sof
+*.pof
+*.cdf
+*.sld
+*.sopcinfo
+*.smsg
+output_files/
+incremental_db/
+db/
+
+# --- SymbiYosys / Yosys ---
+*.sby
+*.ys
+*.json
+*.dot
+yosys_output/
+yosys_temp/
+
+# --- GTKWave temporary files ---
+*.gtkw
+*.sav
+
+# --- Backup directories ---
+*/backup/
+*/temp/
+*/tmp/
+*/__pycache__/
+
+# --- IDE specific ---
+.vscode/
+.idea/
+*.user
+*.project
+*.workspace
+
+# --- OS files ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Reports, generated PDFs ---
+reports/
+*.pdf
+!docs/*.pdf  # Keep documentation PDFs if inside /docs
